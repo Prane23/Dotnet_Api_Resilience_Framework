@@ -2,8 +2,6 @@
 using Error_Handling.Extensions;
 using Error_Handling.Middleware;
 using Serilog;
-using Serilog.Extensions.Hosting;
-
 var builder = WebApplication.CreateBuilder(args);
 
 builder.Host.UseSerilog();
@@ -33,6 +31,7 @@ Log.Logger = new LoggerConfiguration()
         shared: true,
         outputTemplate: "[{Timestamp:yyyy-MM-dd HH:mm:ss.fff}] [{Level}] {Message:lj} TraceId={TraceId}{NewLine}{Exception}"
     )
+    .WriteTo.Seq("http://localhost:5341")
     .CreateLogger();
 
 
