@@ -1,7 +1,7 @@
 # 🚀 .NET API Resilience Framework
 
-A production‑ready **.NET 10 Web API** showcasing advanced **error handling**, **logging**, **resilience patterns**, and **observability**.  
-This project acts as a reference architecture for building **robust**, **fault‑tolerant**, and **developer‑friendly** APIs.
+A production‑grade  **.NET 10 Web API Template** showcasing advanced **error handling**, **logging**, **resilience patterns**, and **observability**.  
+This project acts as a reference architecture for building **robust**, **fault‑tolerant**, and  **developer‑friendly** APIs.
 
 ---
 
@@ -38,9 +38,9 @@ This project acts as a reference architecture for building **robust**, **fault�
 ### 🏛 Clean Architecture
 - Clear separation of middleware, extensions, resilience policies, and API endpoints
 - Extension‑based configuration 
-- Plug‑and‑play components  
+- Plug‑and‑play components
+- Docker support
 ---
-
 ## 📂 Project Structure
 ```
 Dotnet_Api_Resilience_Framework
@@ -62,3 +62,20 @@ Dotnet_Api_Resilience_Framework
 │
 └── README.md
 ```
+## 📊 Structured Logging with Seq
+This project includes first‑class Seq support for real‑time structured logging.
+
+▶️ Run Seq locally (using docker) 
+ - Open UI: http://localhost:5341
+ - Serilog configuration
+   - .WriteTo.Seq("http://localhost:5341")
+<img width="1844" height="490" alt="image" src="https://github.com/user-attachments/assets/9206a5db-bac6-4f2f-aacf-fa15ef78c84c" />
+  - Dashboard
+  <img width="1840" height="673" alt="image" src="https://github.com/user-attachments/assets/5b1b6870-a50d-4409-9110-838220bae41e" />
+---
+    
+---
+## 🙌 Author
+**Prashant**  
+Building resilient .NET APIs | Observability  | Logging | Fault‑Tolerance 
+   
